@@ -1,5 +1,5 @@
-int b = 10;
-int c = 20;
+int b = 0;
+int c = 0;
 
 int result = b + c;
 print(result);
